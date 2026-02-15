@@ -1,0 +1,125 @@
+.App {
+  text-align: center;
+}
+
+.App-logo {
+  height: 40vmin;
+  pointer-events: none;
+}
+
+@media (prefers-reduced-motion: no-preference) {
+  .App-logo {
+    animation: App-logo-spin infinite 20s linear;
+  }
+}
+
+.App-header {
+  background-color: #282c34;
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  font-size: calc(10px + 2vmin);
+  color: white;
+}
+
+.App-link {
+  color: #61dafb;
+}
+
+@keyframes App-logo-spin {
+  from {
+    transform: rotate(0deg);
+  }
+  to {
+    transform: rotate(360deg);
+  }
+}
+
+
+
+
+/* src/App.css */
+
+.app-container {
+  max-width: 800px;
+  margin: 0 auto;
+  padding: 20px;
+  font-family: 'Poppins', sans-serif;
+}
+
+.header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 30px;
+}
+
+.header h1 {
+  color: #08082c;
+  background-color:rgb(204, 174, 233) ;
+  padding: 20px;
+  border-radius: 20px;
+}
+.header h1:hover{
+  color: rgb(227, 233, 233);
+  background-color: #c02bb4;
+}
+
+/* .header h1 {
+  color: #08082c;
+  background: linear-gradient(135deg, #cdaee9, #bfa0e0);
+  padding: 20px 30px;
+  border-radius: 20px;
+  text-align: center;
+  font-size: 2rem;
+  font-weight: 600;
+  box-shadow: 0 6px 15px rgba(0,0,0,0.1);
+  transition: all 0.3s ease;
+  cursor: default;
+}
+
+.header h1:hover {
+  color: #ffffff;
+  background-color: linear-gradient(135deg, #9b59b6, #8e44ad);
+  box-shadow: 0 8px 20px rgba(0,0,0,0.2);
+  transform: translateY(-3px);
+} */
+
+
+
+.logout-button {
+  padding: 8px 16px;
+  background-color: #126af7;
+  color: white;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+  font-weight: 500;
+  transition: background-color 0.2s ease;
+}
+
+.logout-button:hover {
+  background-color: #b9c02b;
+}
+
+
+/* src/App.css */
+
+/* Full-page background */
+body {
+  margin: 0;
+  padding: 0;
+  background: rgb(227, 220, 220); /* light gradient */
+  min-height: 100vh;
+  font-family: 'Poppins', sans-serif;
+}
+
+
+/* Optional: center the app container */
+.app-container {
+  max-width: 800px;
+  margin: 0 auto;
+  padding: 20px;
+}

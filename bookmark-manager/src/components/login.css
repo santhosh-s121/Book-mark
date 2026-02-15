@@ -1,0 +1,50 @@
+/* src/components/Login.css */
+
+.login-page {
+  height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  background: linear-gradient(135deg, #4a90e2, #50e3c2);
+  font-family: 'Poppins', sans-serif;
+}
+
+.login-card {
+  background-color: rgba(221, 221, 215, 0.95);
+  padding: 40px 50px;
+  border-radius: 16px;
+  box-shadow: 0 8px 15px;
+  text-align: center;
+  transition: all 0.3s ease; 
+}
+
+.login-card:hover {
+  background-color: #ece3a3; 
+  box-shadow: 0 12px 25px rgba(0, 0, 0, 0.15); 
+  transform: translateY(-3px); 
+}
+
+
+
+.login-card h2 {
+  margin-bottom: 30px;
+  color: #1a1a2e;
+}
+
+.login-button {
+  padding: 12px 30px;
+  background-color: #f24242;
+  color: rgb(252, 246, 246);
+  font-size: 1rem;
+  font-weight: 500;
+  border: none;
+  border-radius: 12px;
+  cursor: pointer;
+  transition: background-color 0.2s ease;
+}
+
+.login-button:hover {
+  background-color: #9ae815;
+  color: #1a1a2e;
+  box-shadow: 0px 5px 5px;
+}

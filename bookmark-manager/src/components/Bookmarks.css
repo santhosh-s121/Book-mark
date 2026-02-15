@@ -1,0 +1,137 @@
+/* src/components/BookmarksModern.css */
+
+.bookmarks-container {
+  max-width: 700px;
+  margin: 50px auto;
+  padding: 30px 40px;
+  background: linear-gradient(rgb(117, 220, 233));
+  border-radius: 16px;
+  box-shadow: 0px 8px 10px;
+  font-family: 'Poppins', sans-serif;
+}
+
+.bookmarks-container h2 {
+  text-align: center;
+  margin-bottom: 25px;
+  color: #070714;
+  font-size: 2rem;
+}
+
+
+.input-group {
+  display: flex;
+  gap: 10px;
+  margin-bottom: 20px;
+}
+
+
+.input-group input {
+  flex: 1;
+  padding: 12px 15px;
+  border: none;
+  border-radius: 10px;
+  font-size: 1rem;
+  box-shadow: inset 0 2px 4px rgba(0,0,0,0.1);
+}
+
+.input-group input:focus {
+  outline: none;
+  box-shadow: 0 8px 20px rgb(66, 62, 69);
+}
+
+.add-button {
+  padding: 12px 25px;
+  background: #126ed7;
+  color: white;
+  border: none;
+  border-radius: 10px;
+  font-size: 1rem;
+  cursor: pointer;
+  transition: 0.2s ease;
+}
+
+.add-button:hover {
+  background: #0b4b82;
+}
+
+.bookmarks-list {
+  list-style: none;
+  padding: 0;
+}
+
+.bookmarks-list li {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  background: rgb(243, 236, 236);
+  padding: 15px 20px;
+  margin-bottom: 12px;
+  border-radius: 12px;
+  box-shadow: 0 4px 10px rgba(0,0,0,0.08);
+  transition: transform 0.15s ease;
+}
+
+.bookmarks-list li:hover {
+  transform: translateY(-3px);
+}
+
+.bookmarks-list li a {
+  color: #081524;
+  text-decoration: none;
+  font-weight: 500;
+  font-size: 1.1rem;
+}
+
+.bookmarks-list li a:hover {
+  text-decoration: underline;
+}
+
+.delete-button {
+  padding: 6px 12px;
+  background: #ee4040;
+  color: rgb(247, 242, 242);
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+  transition: 0.2s ease;
+}
+
+.delete-button:hover {
+  background: #d55d5d;
+}
+
+/* Responsive */
+@media (max-width: 600px) {
+  .input-group {
+    flex-direction: column;
+  }
+
+  .add-button {
+    width: 100%;
+    margin-top: 10px;
+  }
+}
+
+
+.error-msg {
+  background-color: #e42e2e; /* red alert */
+  color: white;
+  padding: 10px 15px;
+  border-radius: 8px;
+  margin-bottom: 15px;
+  text-align: center;
+  font-weight: 500;
+  box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+  animation: fadein 0.3s, fadeout 0.3s 2.7s;
+}
+
+/* fade in and out */
+@keyframes fadein {
+  from { opacity: 0; }
+  to { opacity: 1; }
+}
+
+@keyframes fadeout {
+  from { opacity: 1; }
+  to { opacity: 0; }
+}
